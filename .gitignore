@@ -1,0 +1,52 @@
+# === Python Artifacts ===
+__pycache__/
+*.py[cod]
+*$py.class
+
+# === Virtual Environments ===
+.env
+.venv
+venv/
+ENV/
+env/
+env.bak/
+*.env   # if you keep environment variable files
+
+# === Build & Packaging ===
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+*.manifest
+*.spec    # PyInstaller
+
+# === Logs & Databases ===
+*.log
+*.sqlite3
+*.db
+
+# === Test & Coverage ===
+.coverage
+.tox/
+.nox/
+*.cover
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+# === Jupyter Notebooks ===
+.ipynb_checkpoints
+*.ipynb_convert
+
+# === IDE/Editor Specific ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
